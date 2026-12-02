@@ -60,6 +60,7 @@ A universal, curated directory of standout GitHub repositories, developer utilit
 | [HyperFrames](https://github.com/heygen-com/hyperframes) | Agent-native framework by HeyGen to render HTML, CSS, and animations into deterministic MP4 videos | Video Rendering |
 | [Lemo-Opuscar](https://github.com/lemomo-ai/lemo-opuscar) | Code-directed AI filmmaking framework and agent skill for generating cinematic videos via Canvas, WebGL, and code | Agent Filmmaking |
 | [Brag](https://github.com/latent-spaces/brag) | Agent skill that reads codebases to automatically generate product launch videos via HyperFrames | Video Generation |
+| [ffmpeg-skill](https://github.com/kajisho5/ffmpeg-skill) | Local video editing agent skill and MCP server exposing 42 FFmpeg tools with zero cloud dependencies | Video Editing / MCP |
 | [Ollama](https://github.com/ollama/ollama) | Run Llama 3, Mistral, and other large language models locally | Local AI Runtime |
 | [vLLM](https://github.com/vllm-project/vllm) | High-throughput, memory-efficient LLM serving and inference engine | Inference Engine |
 | [WanGP](https://github.com/deepbeepmeep/WanGP) | VRAM-optimized generative platform to run video & image models (Wan 2.1, Hunyuan, Flux) on consumer GPUs | Video Generation |
@@ -101,6 +102,9 @@ A universal, curated directory of standout GitHub repositories, developer utilit
 | [LocalStack](https://github.com/localstack/localstack) | Fully-functional local cloud stack for testing AWS applications offline | Cloud Emulation |
 | [Floci](https://github.com/floci-io/floci) | Fast, lightweight local cloud emulator for testing AWS and serverless services with real Docker runtimes | Cloud Emulation |
 | [HTTPie](https://github.com/httpie/cli) | User-friendly command-line HTTP client with JSON support and colorization | API Client |
+| [yt-dlp](https://github.com/yt-dlp/yt-dlp) | Feature-rich command-line audio and video downloader supporting thousands of sites | Media Downloader / CLI |
+| [Temporal](https://github.com/temporalio/temporal) | Durable execution platform for building fault-tolerant distributed workflows and microservices | Workflow Orchestration |
+| [HydraDB](https://github.com/hydra-db/hydradb) | Object-store-native distributed graph database in Rust for GraphRAG and AI agent memory | Graph Database / AI Infra |
 | [agent-qa](https://github.com/vostride/agent-qa) | Natural-language web and mobile QA agent with persistent memory and screenshot regression testing | QA Automation |
 | [Remotion](https://github.com/remotion-dev/remotion) | Create production-grade, programmatic videos using React, TypeScript, and web standards | Video Framework / React |
 
@@ -149,6 +153,8 @@ A universal, curated directory of standout GitHub repositories, developer utilit
 | [Hallmark](https://github.com/Nutlope/hallmark) | AI design skill with curated themes, automated audits, and redesign modes to kill generic AI aesthetics | Agent Design Skill |
 | [Diagram Design](https://github.com/cathrynlavery/diagram-design) | Agent skill generating publication-grade HTML + SVG diagrams and flows without diagram clutter | Architecture / Diagram |
 | [Motion](https://github.com/motiondivision/motion) | Modern, production-ready animation library for React and JavaScript (formerly Framer Motion) | Animation Library |
+| [Motion Skills](https://github.com/iart-ai/motion-skills) | Modular pack of 56 agent skills for generating code-driven motion graphics, typography, and WebGL videos | Motion Graphics Skill |
+| [Three.js Skills](https://github.com/CloudAI-X/threejs-skills) | Version-verified skill pack teaching AI coding agents modern Three.js, React Three Fiber, and WebGPU/TSL | 3D / WebGL Skill |
 
 [<img src="assets/icons/arrow-up.svg" width="14" height="14" align="absmiddle" /> Back to Top](#table-of-contents)
 
@@ -160,6 +166,7 @@ A universal, curated directory of standout GitHub repositories, developer utilit
 | :--- | :--- | :--- |
 | [PentAGI](https://github.com/vxcontrol/pentagi) | Fully autonomous AI agent system for executing penetration tests inside isolated Docker environments | Autonomous Pentesting |
 | [ARTEX](https://github.com/BaaRai/ARTEX) | Self-hosted multi-agent autonomous penetration testing system with traceable proof-of-exploit receipts | Autonomous Pentesting |
+| [AiSOC](https://github.com/beenuar/AiSOC) | Open-source self-hosted AI Security Operations Center with alert fusion, MITRE triage, and an MCP server | AI SOC / SecOps |
 | [The Book of Secret Knowledge](https://github.com/trimstray/the-book-of-secret-knowledge) | Inspiring collection of manuals, cheat sheets, and security toolkits | Security & DevOps |
 | [Presidio](https://github.com/data-privacy-stack/presidio) | Microsoft's open-source framework to recognize, redact, and anonymize PII across text and images | Data Privacy / PII |
 | [Security Audit Skill](https://github.com/cloudflare/security-audit-skill) | Multi-phase security audit agent skill by Cloudflare for systematic code review and vuln hunting | Agent Security Skill |
@@ -167,6 +174,7 @@ A universal, curated directory of standout GitHub repositories, developer utilit
 | [PayloadsAllTheThings](https://github.com/swisskyrepo/PayloadsAllTheThings) | Curated payloads and bypass techniques for web application security | Cheat Sheet / Payloads |
 | [OWASP Cheat Sheet Series](https://github.com/OWASP/CheatSheetSeries) | High-value, concise application security guidance and defense tactics | Best Practices |
 | [Watermarks Remover](https://github.com/guillaumemeyer/watermarks-remover) | Privacy toolkit to strip invisible AI watermarks, zero-width tracking characters, and metadata | Privacy / Sanitizer |
+| [f-ck_data_brokers](https://github.com/gary23w/f-ck_data_brokers) | Dependency-free local Python script and MCP server automating CCPA/GDPR deletion requests to 750+ data brokers | Data Privacy / Opt-Out |
 | [Vaultwarden](https://github.com/dani-garcia/vaultwarden) | Lightweight Bitwarden-compatible server written in Rust for self-hosting | Password Vault |
 | [Domain Digger](https://github.com/wotschofsky/domain-digger) | Open-source toolkit for advanced domain analysis, DNS exploration, and OSINT infrastructure investigation | OSINT / Network |
 | [Cartography](https://github.com/cartography-cncf/cartography) | Technical asset mapping tool consolidating infrastructure assets and relationships into a Neo4j graph | Asset Mapping / Cloud |
