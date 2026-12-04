@@ -7,9 +7,9 @@
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](CONTRIBUTING.md)
 [![Curated Resources](https://img.shields.io/badge/Curated%20Resources-125+-8A2BE2.svg)](#table-of-contents)
-[![GitHub Stars](https://img.shields.io/github/stars/FirdowsRahaman/the-ultimate-collection?style=flat&color=yellow)](https://github.com/FirdowsRahaman/the-ultimate-collection)
-[![GitHub Forks](https://img.shields.io/github/forks/FirdowsRahaman/the-ultimate-collection?style=flat&color=blue)](https://github.com/FirdowsRahaman/the-ultimate-collection/network/members)
-[![Link Checker](https://github.com/FirdowsRahaman/the-ultimate-collection/actions/workflows/link-checker.yml/badge.svg)](https://github.com/FirdowsRahaman/the-ultimate-collection/actions/workflows/link-checker.yml)
+[![GitHub Stars](https://img.shields.io/github/stars/FirdowsRahaman/awesome-ai-devtools?style=flat&color=yellow)](https://github.com/FirdowsRahaman/awesome-ai-devtools)
+[![GitHub Forks](https://img.shields.io/github/forks/FirdowsRahaman/awesome-ai-devtools?style=flat&color=blue)](https://github.com/FirdowsRahaman/awesome-ai-devtools/network/members)
+[![Link Checker](https://github.com/FirdowsRahaman/awesome-ai-devtools/actions/workflows/link-checker.yml/badge.svg)](https://github.com/FirdowsRahaman/awesome-ai-devtools/actions/workflows/link-checker.yml)
 [![Awesome](https://awesome.re/badge.svg)](https://github.com/sindresorhus/awesome)
 
 > **"Find it once, save it, never search for it again."**
