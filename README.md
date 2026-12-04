@@ -272,6 +272,16 @@ Found a repository or tool that saves you hours? Add it!
 
 ---
 
+## Companion Governance & Architecture Guides
+
+For teams implementing production AI agents, RAG, and MCP tooling from this directory:
+
+- [Engineering Guides (EU AI Act, GDPR, RAG, Text-to-SQL, MCP & Quotas)](https://firdowsrahaman.github.io/guides/)
+- [Enterprise AI Case Studies & Benchmarks](https://firdowsrahaman.github.io/case-studies/)
+- [Implementation Sprints](https://firdowsrahaman.github.io/solutions/)
+
+---
+
 ## <img src="assets/icons/contribute.svg" width="22" height="22" align="absmiddle" /> Contributing <a id="contributing"></a>
 
 Contributions are warmly welcomed! Please read [CONTRIBUTING.md](CONTRIBUTING.md) for details on formatting, guidelines, and submitting a pull request.
