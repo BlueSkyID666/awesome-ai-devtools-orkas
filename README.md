@@ -277,7 +277,6 @@ Found a repository or tool that saves you hours? Add it!
 For teams implementing production AI agents, RAG, and MCP tooling from this directory:
 
 - [Engineering Guides (EU AI Act, GDPR, RAG, Text-to-SQL, MCP & Quotas)](https://firdowsrahaman.github.io/guides/)
-- [Enterprise AI Case Studies & Benchmarks](https://firdowsrahaman.github.io/case-studies/)
 - [Implementation Sprints](https://firdowsrahaman.github.io/solutions/)
 
 ---
